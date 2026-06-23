@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+dist/
+*.log
+
+# Environment files with secrets — never commit these.
+.env
+.env.local
+.env.*.local
+client/.env
+server/.env
